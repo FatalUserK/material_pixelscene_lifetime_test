@@ -36,11 +36,11 @@ function material_area_checker_failed(x, y)
 		frames = 0
 	end
 
-	if frames % 15 == 0 then
+	if frames % 15 == 0 and frames < 361 then
 		print(("FAIL AT [%d,%d] FOR [%d]"):format(x,y, frames)) --print 4 times a second
-		if frames == 300 then
+		if frames == 300 then --swap after 6 seconds of failure
 			summon_new_test()
-		elseif frames == 360 then
+		elseif frames == 360 then --print error 1 second later if swap failed
 			print("shit broke :/")
 			print("shit broke :/")
 			print("shit broke :/")

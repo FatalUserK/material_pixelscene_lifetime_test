@@ -9,26 +9,26 @@
 		look_for_failure="1"
 		update_every_x_frame="1"
 		count_min="5"
-		material="pixel_scene_void_liquid"
-		material2="regular_void_liquid"
+		material="regular_void_liquid"
+		material2="pixel_scene_void_liquid"
 		kill_after_message="0"
-		area_aabb.min_x="-110"
-		area_aabb.max_x="110"
-		area_aabb.min_y="-110"
-		area_aabb.max_y="110"
+		area_aabb.min_x="-50"
+		area_aabb.max_x="50"
+		area_aabb.min_y="-50"
+		area_aabb.max_y="50"
 	/>
 
 	<MaterialAreaCheckerComponent
 		look_for_failure="0"
 		update_every_x_frame="1"
 		count_min="5"
-		material="pixel_scene_void_liquid"
-		material2="regular_void_liquid"
+		material="regular_void_liquid"
+		material2="pixel_scene_void_liquid"
 		kill_after_message="0"
-		area_aabb.min_x="-110"
-		area_aabb.max_x="110"
-		area_aabb.min_y="-110"
-		area_aabb.max_y="110"
+		area_aabb.min_x="-50"
+		area_aabb.max_x="50"
+		area_aabb.min_y="-50"
+		area_aabb.max_y="50"
 	/>
 
 	<VariableStorageComponent
