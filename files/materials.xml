@@ -1,0 +1,26 @@
+<Materials>
+	<CellDataChild
+		_parent="void_liquid"
+		name="pixel_scene_void_liquid"
+		wang_color="ffab33ba"
+        ui_name="PIXELSCENE"
+		lifetime="10200"
+		density="0"
+    >
+        <Graphics
+            color = "FF0000FF"
+        />
+    </CellDataChild>
+
+	<CellDataChild
+		_parent="void_liquid"
+		name="regular_void_liquid"
+		wang_color="ffab33bc"
+        ui_name="REGULAR"
+		density="0"
+    >
+        <Graphics
+            color = "FFFF0000"
+        />
+    </CellDataChild>
+</Materials>

@@ -1,0 +1,20 @@
+<Entity>
+    <ParticleEmitterComponent
+        image_animation_loop="0"
+        image_animation_file="mods/material_pixelscene_lifetime_test/files/red_box.png"
+        create_real_particles="1"
+        emitted_material_name="rock_hard"
+        airflow_time="0"
+    />
+
+    <ParticleEmitterComponent
+        image_animation_loop="1"
+        image_animation_file="mods/material_pixelscene_lifetime_test/files/red.png"
+        create_real_particles="1"
+        emitted_material_name="regular_void_liquid"
+        delay_frames="8"
+        airflow_time="0"
+    />
+
+    <LifetimeComponent lifetime = "12"/>
+</Entity>

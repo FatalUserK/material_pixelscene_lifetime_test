@@ -1,0 +1,38 @@
+<Entity>
+	<LuaComponent
+		script_material_area_checker_failed="mods/material_pixelscene_lifetime_test/files/check.lua"
+		script_material_area_checker_success="mods/material_pixelscene_lifetime_test/files/check.lua"
+		script_source_file="mods/material_pixelscene_lifetime_test/files/check.lua"
+	/>
+
+	<MaterialAreaCheckerComponent
+		look_for_failure="1"
+		update_every_x_frame="1"
+		count_min="5"
+		material="pixel_scene_void_liquid"
+		material2="regular_void_liquid"
+		kill_after_message="0"
+		area_aabb.min_x="-110"
+		area_aabb.max_x="110"
+		area_aabb.min_y="-110"
+		area_aabb.max_y="110"
+	/>
+
+	<MaterialAreaCheckerComponent
+		look_for_failure="0"
+		update_every_x_frame="1"
+		count_min="5"
+		material="pixel_scene_void_liquid"
+		material2="regular_void_liquid"
+		kill_after_message="0"
+		area_aabb.min_x="-110"
+		area_aabb.max_x="110"
+		area_aabb.min_y="-110"
+		area_aabb.max_y="110"
+	/>
+
+	<VariableStorageComponent
+		name="tracker"
+		value_int="0"
+	/>
+</Entity>
