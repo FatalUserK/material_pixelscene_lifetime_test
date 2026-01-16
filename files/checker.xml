@@ -8,7 +8,7 @@
 	<MaterialAreaCheckerComponent
 		look_for_failure="1"
 		update_every_x_frame="1"
-		count_min="5"
+		count_min="5000"
 		material="regular_void_liquid"
 		material2="pixel_scene_void_liquid"
 		kill_after_message="0"
@@ -21,7 +21,7 @@
 	<MaterialAreaCheckerComponent
 		look_for_failure="0"
 		update_every_x_frame="1"
-		count_min="5"
+		count_min="5000"
 		material="regular_void_liquid"
 		material2="pixel_scene_void_liquid"
 		kill_after_message="0"
